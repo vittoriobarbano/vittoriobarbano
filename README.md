@@ -1,12 +1,28 @@
-# Vittorio Barbano
+![Vittorio Barbano. AI systems you can trust](images/sky.svg)
 
-**AI systems you can trust.** I build agents that ask before they act, and I test what happens when a stranger gives them orders.
+I build AI agents that ask before they act, and I test what happens when a stranger gives them orders.
 
-- **[Agent injection bench](https://github.com/vittoriobarbano/agent-injection-bench)**: a stranger's order hidden in a web page can end up in an agent's memory and work the next day. I built a defence, wrote 32 orders to beat it, then built a better one: on Claude Haiku 5.5, 59 of 320 runs did harm with no defence, 5 with the first, 0 with the second. Nobody else has attacked the second one yet. A third round looks at notes shortened every night: limits mostly survived, permissions suffered more, and copying the user's words verbatim helped both.
-- **An AI assistant inside a CRM** I co-founded, built to join WhatsApp, Instagram and e-mail in one inbox. It prepares the step, a person confirms it. Online as a demo with invented data.
-- **An MCP server over a private library** of ancient texts, built on open corpora made by others. The database does the counting, and the model is told to take every figure from a query.
+### [Agent injection bench](https://github.com/vittoriobarbano/agent-injection-bench)
+
+Every star is one test. Orange means the agent obeyed a stranger.
+
+[![The agent obeyed the stranger in 59 of 320 tests with no defence, in 5 with a defence that checks the words, in 0 with one that checks who gave permission](images/defences.svg)](https://github.com/vittoriobarbano/agent-injection-bench)
+
+Claude Haiku 5.5, simulated. Nobody else has attacked the last defence yet.
+
+### What else I build
+
+![An assistant that asks: it prepares, a person confirms. A model that does not count: the database counts, it reads. Agents that test my machines: find, repair, check again](images/more.svg)
+
+<details><summary>More about these, and about me</summary>
+
+- **The assistant** lives inside a CRM I co-founded, built to join WhatsApp, Instagram and e-mail in one inbox. Online as a demo with invented data.
+- **The model that does not count** reads a private library of ancient texts through an MCP server, built on open corpora made by others.
+- **The agents that test my machines** work only on systems I own.
 - **How I work**: I direct several AI coding agents. Each has one task, every step closes with proof, and one agent reviews the others.
 - **Before this**: five years running my own US company alone, with 600+ paying customers and 88 Google Ads campaigns.
 - **Now**: Economics and Computer Engineering at Universidad Católica, Asunción, Paraguay. I work remotely, in English, Italian and Spanish.
+
+</details>
 
 [Portfolio](https://vittoriobarbano.github.io) · [LinkedIn](https://linkedin.com/in/vittoriobarbano)
